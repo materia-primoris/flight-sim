@@ -12,7 +12,8 @@ Design: see `architecture-design.md`.
 
 ## Game controls
 
-Space = throttle, Up/Down = pitch, Left/Right = bank + turn.
+Space = throttle, Down arrow = nose up, Up arrow = nose down (joystick style),
+Left/Right = bank + turn.
 
 ## Develop (game-web)
 

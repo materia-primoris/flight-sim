@@ -28,7 +28,7 @@ export class Hud {
   private msg = byId('hud-msg');
 
   constructor(private cfg: FlightConfig = DEFAULT_CONFIG) {
-    this.showHint('Hold SPACE to start the take-off roll.<br>At 140 km/h pull UP to lift off.');
+    this.showHint('Hold SPACE to start the take-off roll.<br>At 140 km/h pull DOWN (stick back) to lift off.');
   }
 
   update(s: FlightState): void {

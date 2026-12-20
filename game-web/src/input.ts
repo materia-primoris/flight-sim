@@ -25,7 +25,8 @@ export class Keyboard {
       ((this.held.has(pos) ? 1 : 0) - (this.held.has(neg) ? 1 : 0)) as -1 | 0 | 1;
     return {
       throttle: this.held.has('Space'),
-      pitch: axis('ArrowDown', 'ArrowUp'), // Up arrow = nose up
+      // Joystick style: Down arrow = pull back = nose UP, Up arrow = push forward = nose DOWN.
+      pitch: axis('ArrowUp', 'ArrowDown'),
       roll: axis('ArrowLeft', 'ArrowRight'), // Right arrow = bank/turn right
     };
   }

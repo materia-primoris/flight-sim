@@ -25,7 +25,7 @@ window.addEventListener('keydown', (e) => {
   if (e.code === 'KeyR' && isFinished(state)) {
     state = createInitialState();
     reported = false;
-    hud.showHint('Hold SPACE to start the take-off roll.<br>At 140 km/h pull UP to lift off.');
+    hud.showHint('Hold SPACE to start the take-off roll.<br>At 140 km/h pull DOWN (stick back) to lift off.');
   }
 });
 
